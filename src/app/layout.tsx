@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Hao Digital 内部导航",
+  title: "IOU Navigation Portal",
   description: "公司内部导航页",
 };
 
